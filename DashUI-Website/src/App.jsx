@@ -13,7 +13,7 @@ function App() {
         <Route path="/register" element={<RegisterPage/>} />
         <Route path="/login" element={<LoginPage/>} />
         <Route path="/forgotPassword" element={<ForgotPasswordPage/>} />
-        <Route path="/DashboardPage" element={<DashboardPage/>} />
+        <Route path="/dashboard" element={<DashboardPage/>} />
       </Routes>
     </>
   );
