@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #141414;
+    font-family: 'Inter', sans-serif;
+}
+
+@theme {
+  --font-inter: 'Inter', sans-serif;
+  --font-geist:  'Geist', sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+input{
+    -webkit-box-shadow: 0 0 0px 1px #262626 inset;
+    transition:0.3s ease;
+}
+
+input:focus{
+    border-color:#fff;
+}
+
+input::placeholder{
+    color: lab(66.128 -0.0000298023 0.0000119209);
+}
+
+
+#text__dashs::before,
+#text__dashs::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background-color: #D1CFC0;
+}
+
+
+
+#fonts button{
+    transition: all .5s ease;
+}
+
+#fonts button:hover{
+    background-color: #3b3b3ba9;
+}
+
+
+
+.option__signup a{
+    text-decoration: dashed;
+    text-decoration-color: lab(66.128 -0.0000298023 0.0000119209);
+    text-decoration-style: solid;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+    text-decoration-line: underline;
+}
+
+
+.uniq{
+  font-size: 12px;
+  font-weight: 500;
+  color: #AFAFAF;
+  /* background: red; */
+  padding: 0px 8px;
+}
+
+
+/* Width of the scrollbar itself */
+#sidebar-nav::-webkit-scrollbar {
+  width: 5px;
+}
+
+/* The track (background channel the thumb slides in) */
+#sidebar-nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* The draggable thumb — NORMAL state */
+#sidebar-nav::-webkit-scrollbar-thumb {
+  background-color: #2C2C2C;   /* your gold */
+  border-radius: 12px;
+}
+
+#main-content::-webkit-scrollbar {
+  width: 5px;
+}
+
+#main-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#main-content::-webkit-scrollbar-thumb {
+  background-color: #404040; 
+  border-radius: 12px;
+}
+
