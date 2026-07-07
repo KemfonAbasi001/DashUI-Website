@@ -70,19 +70,16 @@ input::placeholder{
 }
 
 
-/* Width of the scrollbar itself */
 #sidebar-nav::-webkit-scrollbar {
   width: 5px;
 }
 
-/* The track (background channel the thumb slides in) */
 #sidebar-nav::-webkit-scrollbar-track {
   background: transparent;
 }
 
-/* The draggable thumb — NORMAL state */
 #sidebar-nav::-webkit-scrollbar-thumb {
-  background-color: #2C2C2C;   /* your gold */
+  background-color: #2C2C2C; 
   border-radius: 12px;
 }
 
@@ -98,4 +95,12 @@ input::placeholder{
   background-color: #404040; 
   border-radius: 12px;
 }
+
+
+
+
+
+
+
+
 
