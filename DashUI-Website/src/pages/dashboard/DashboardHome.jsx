@@ -20,15 +20,6 @@ const menusvg = (
   </svg>
 );
 
-const collagesvg = (
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4.5 h-4.5">
-    <rect x="3" y="3" width="8" height="8" rx="1"/>
-    <rect x="13" y="3" width="8" height="8" rx="1"/>
-    <rect x="3" y="13" width="8" height="8" rx="1"/>
-    <rect x="13" y="13" width="8" height="8" rx="1"/>
-  </svg>
-);
-
 const resumesvg = (
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4.5 h-4.5">
     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
@@ -169,7 +160,7 @@ function DashboardHome() {
               accent="#9b93f0"
               title="Business cards"
               subtitle="Ready-to-edit contact cards"
-              count={12}
+              count={8}
               to="/dashboard/templates/business-cards"
               preview={
                 <>
@@ -200,23 +191,6 @@ function DashboardHome() {
                     </div>
                   ))}
                 </div>
-              }
-            />
-
-            <TemplateCategoryCard
-              svgcode={collagesvg}
-              accent="#4fcda0"
-              title="Photo collages"
-              subtitle="Scattered multi-photo layouts"
-              count={15}
-              to="/dashboard/templates/photo-collages"
-              preview={
-                <>
-                  <div className="absolute w-8 h-8 bg-[#222222] border border-[#333333] rounded" style={{ top: 10, left: 14, transform: "rotate(-8deg)" }} />
-                  <div className="absolute w-8 h-8 bg-[#222222] border border-[#333333] rounded" style={{ top: 22, left: 42, transform: "rotate(5deg)" }} />
-                  <div className="absolute w-8 h-8 bg-[#222222] border border-[#333333] rounded" style={{ top: 8, left: 70, transform: "rotate(-3deg)" }} />
-                  <div className="absolute w-8 h-8 bg-[#222222] border border-[#333333] rounded" style={{ top: 24, left: 98, transform: "rotate(9deg)" }} />
-                </>
               }
             />
 

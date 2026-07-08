@@ -11,10 +11,15 @@ body{
 @theme {
   --font-inter: 'Inter', sans-serif;
   --font-geist:  'Geist', sans-serif;
+  
   --font-alex:  "Alex Brush", cursive;
   --font-mont:  "Montserrat", sans-serif;
+
   --font-Basker: "Libre Baskerville", serif;
   --font-Franklin: "Libre Franklin", sans-serif;
+
+  --font-garamond: "Cormorant Garamond", serif;
+  --font-moda: "Bodoni Moda", serif;
 }
 
 a{
