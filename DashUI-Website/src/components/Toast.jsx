@@ -38,7 +38,7 @@ export default function Toast({
   return (
     <div className="fixed bottom-6 left-6 z-50">
       <div
-        className={`flex items-center gap-3 rounded-lg bg-zinc-900 text-white shadow-lg px-4 py-3 pr-3 min-w-[280px] max-w-sm
+        className={`flex items-center gap-3 rounded-lg bg-zinc-900 text-white shadow-lg px-4 py-3 pr-3 min-w-70 max-w-sm
           transition-all duration-300 ease-out
           ${entered ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
       >

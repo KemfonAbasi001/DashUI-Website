@@ -231,7 +231,7 @@ function LandingPage() {
         </div>
         <div className="w-[80%] mt-20 relative">
           <img src={photo} alt="" className="w-full" />
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent from-60% to-[#141414] pointer-events-none"></div>
+          <div className="absolute inset-0 bg-linear-to-b from-transparent from-60% to-[#141414] pointer-events-none"></div>
         </div>
     </section>
 
@@ -239,7 +239,7 @@ function LandingPage() {
       <div className="w-[85%] flex justify-center items-center flex-col gap-12">
         <div className="w-full text-center flex flex-col gap-4">
           <h1 className="text-[48px] font-medium leading-12 text-[#D1CFC0]">Design Less. Launch More.</h1>
-          <p className="text-[16px] leading-[24px] font-normal max-w-[60%] self-center text-[#8E8A83]">Explore thoughtfully designed templates built with modern technologies, refined aesthetics, and production-ready code—so you can focus on building your product, not redesigning the basics.</p>
+          <p className="text-[16px] leading-6 font-normal max-w-[60%] self-center text-[#8E8A83]">Explore thoughtfully designed templates built with modern technologies, refined aesthetics, and production-ready code—so you can focus on building your product, not redesigning the basics.</p>
         </div>
         <div className="w-full gap-6 flex flex-col">
           <div className="flex justify-between">
@@ -259,7 +259,7 @@ function LandingPage() {
       <div className="w-[85%] flex justify-center items-center flex-col gap-12">
         <div className="w-full text-center flex flex-col gap-4">
           <h1 className="text-[48px] font-medium leading-14 text-[#D1CFC0]">Build Without Starting<br/> From Scratch</h1>
-          <p className="text-[16px] leading-[24px] font-normal max-w-[60%] self-center text-[#8E8A83]">Beautifully designed, fully responsive templates built with clean code, scalable architecture, and a focus on user experience.</p>
+          <p className="text-[16px] leading-6 font-normal max-w-[60%] self-center text-[#8E8A83]">Beautifully designed, fully responsive templates built with clean code, scalable architecture, and a focus on user experience.</p>
         </div>
         <div className="flex justify-between flex-row-reverse">
           <img src={mobile} alt="" className="w-[35%]" />
